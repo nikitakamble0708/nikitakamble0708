@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Nikita Kamble! 👋
 
-<!--
-**nikitakamble0708/nikitakamble0708** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | Power BI | Excel | Python
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science student passionate about Data Analytics, data visualization, and transforming raw data into meaningful business insights.
+
+## 💻 Technical Skills
+
+- Microsoft Excel
+- Power BI
+- Power Query
+- DAX
+- Python
+- SQL
+- Data Cleaning
+- Data Visualization
+
+## 📊 My Projects
+
+### 1. Sales Performance Analysis Dashboard
+- Developed an interactive dashboard using Microsoft Power BI.
+- Analyzed sales, profit, orders, customers, regions, and product performance.
+- Created KPIs and interactive visualizations using DAX.
+
+🔗 [View Project on GitHub](https://github.com/nikitakamble0708/Sales-Performance-Analysis)
+
+## 🎯 Career Objective
+
+Seeking an opportunity as a Fresher Data Analyst where I can apply my analytical skills, gain practical experience, and contribute to business growth through data-driven insights.
+
+## 📫 Connect With Me
+
+- GitHub: [nikitakamble0708](https://github.com/nikitakamble0708)
+
+---
+
+⭐ Thank you for visiting my profile!
